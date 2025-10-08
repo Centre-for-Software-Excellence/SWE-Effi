@@ -12,10 +12,10 @@ import { H4, Muted } from '../../md';
 
 export default function CitationCard() {
   const bibtexCitation = `@misc{swe_effi_2025, 
-    title={SWE-Effi: Re-Evaluating SWE Agent Solutions for their Efficiency},
+    title={SWE-Effi: Re-Evaluating Software AI Agent System Effectiveness Under Resource Constraints},
     author={Zhiyu Fan, Kirill Vasilevski, Dayi Lin, Boyuan Chen, Yihao Chen, Zhiqing Zhong, Jie Zhang, Pinjia He, Ahmed E Hassan}, 
     year={2025},
-    url={https://centre-for-software-excellence.github.io/SWE-Effi/about/introducing-SWE-effi},
+    url={https://arxiv.org/abs/2509.09853},
     note={Accessed: ${new Date().toLocaleDateString('en-US', {
       year: 'numeric',
       month: 'long',
