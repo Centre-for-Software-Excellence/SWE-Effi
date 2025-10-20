@@ -1,0 +1,14 @@
+{
+    "gpt-4o-mini-2024-07-18": {
+        "input_token_cost": 0.15,
+        "output_token_cost": 0.6
+    },
+    "Llama-3.3-70B-Instruct-Turbo": {
+        "input_token_cost": 0.038,
+        "output_token_cost": 0.12
+    },
+    "Qwen3-32B": {
+        "input_token_cost": 0.10,
+        "output_token_cost": 0.30
+    }
+}
